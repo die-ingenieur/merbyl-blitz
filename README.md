@@ -1,21 +1,35 @@
-# breadboard-organiser
-<img width="1002" height="661" alt="Screenshot 2026-11-08 23 21 57" src="https://github.com/user-attachments/assets/1dcd931c-3947-4af5-aa5c-7778581bccb8" />
+# marble-blitz
+<img width="557" height="612" alt="image" src="https://github.com/user-attachments/assets/619a6b7b-42f9-4708-86f8-ee3705c700ae" />
 
-Messy components, i made this organiser and breadboard set up to help, with spot to space a power supply module , breadboard, components and a scissor mechanism for fun.
-<img width="670" height="565" alt="Screenshot 2026-11-08 23 23 09" src="https://github.com/user-attachments/assets/b2421a38-5cd9-437d-8697-38833178e9ca" />
-**breadboard+components for referencing purposes. 
-## What are the main components:
-- A simple drawer system
-- scissor mechanism
-- a place to place your breadboard and a breadboard power supply (bc they are cheap enough for the most basic projects anyways)
-- a place to specifically put an arduino uno
-## how can you make it???
-- simply just 3d print the files
-- the drawers and casing can be printed and then simply just place the drawers inside the case , no other steps
-- the bread board holder also requires no further steps
-- for the power supply it is a bit more complex, you will (according to my design) need some breadboard female to male jumper cables.
-  Just plug them into the power supply and use them as power supply sticks
-  
-The power supply in my plan:
+A interactive game of buttons, controllers, and levers to control a ball through a track
 
-<img width="572" height="453" alt="image" src="https://github.com/user-attachments/assets/fa47e515-97f2-4f36-876c-44aa4ad58011" />
+## Why i made it:
+I took heavy inspiration from a pre-existing game screwball scramble. I always found it fascinating 
+how you could use simple mechanisms to guide a ball around of course and so i wanted to attempt to create my own course with a unique structure and mechanisms.
+
+## obstacles: 
+- there are 5 in total.
+- one is the ball jumper, which you press a button and through the lever mechanism, pushes the platform along with the ball, it features
+  little studs on each cylinder to guide the ball
+  <img width="682" height="459" alt="image" src="https://github.com/user-attachments/assets/03e55e9a-7dcd-4fbf-8971-28146b4652bd" />
+
+- the second is a screw which is turned through a gear mechanism, the gears are not originally in place and the player must place them effectively
+  in order to turn the screw and bring the ball up
+- the third is a simple ball drop when it falls through an pin obstacle
+- the 4rth is the infamous ball slider where the user must generate enough on the ball by splitting the bars without the ball falling through.
+- the 5th is a platform where the user is able to control tilt by moving a controller. Then you win i guess or you design another path or more
+  obstacles etc
+
+## How the parts fit:
+- this model was designed to be 3d printed in multiple seperate parts assembled together after.
+- the models are currently unsliced so you will have to do it yourself
+- the main mechanism fits in the bottom and the obstacles will be placed in the upper layer.
+- I plan to spit the project into many different parts to 3d print them and combine them into my final project at the end.
+
+|what is it |cost|supplier|
+|-----------|----|---------|
+|cost to 3d print(from a supplier)| 27.51| printing legion (as this is a project)|
+| shipping | 5 (for me) | printing legion| 
+
+
+
