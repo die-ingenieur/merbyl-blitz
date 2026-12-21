@@ -25,11 +25,17 @@ how you could use simple mechanisms to guide a ball around of course and so i wa
 - the models are currently unsliced so you will have to do it yourself
 - the main mechanism fits in the bottom and the obstacles will be placed in the upper layer.
 - I plan to spit the project into many different parts to 3d print them and combine them into my final project at the end.
+- I plan to create the enclosure out of cardboard but you can still use the files provided
+
+link to Onshape:
+
+[https://cad.onshape.com/documents/8c22f8d7630fb702fcc4a893/w/48736ea13171e9eed6cfd26c/e/594190bdba02608fd950912c?renderMode=0&uiState=6b288a38a3df85008ca3e88e
+](https://cad.onshape.com/documents/8c22f8d7630fb702fcc4a893/w/48736ea13171e9eed6cfd26c/e/594190bdba02608fd950912c?renderMode=0&uiState=6b288a38a3df85008ca3e88e)
 
 |what is it |cost|supplier|
 |-----------|----|---------|
-|cost to 3d print(from a supplier)| 27.51| printing legion (as this is a project)|
-| shipping | 5 (for me) | printing legion| 
+|cost to 3d print(from a supplier)| 14.62 | printing legion |
+| marble(a set of marbles, you can use your own or buy smaller) | $7.42 | amazon| 
 
 
 
